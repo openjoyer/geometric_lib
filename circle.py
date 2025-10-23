@@ -21,5 +21,3 @@ def perimeter(r):
         perimeter (int) : периметр 
     '''
     return 2 * math.pi * r
-
-
