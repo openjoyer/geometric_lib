@@ -19,3 +19,4 @@ def perimeter(a, b):
         perimeter (int) : периметр 
     '''
     return (a + b) * 2
+
